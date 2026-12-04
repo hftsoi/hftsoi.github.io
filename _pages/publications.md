@@ -84,12 +84,12 @@ Listed below are selected publications to which I was a primary author. I also c
    </li>
 
    <li>
-      <div class="pub-row"><span class="pub-left">Similarity Pairing with Energy Mover's Distance for Self-Supervised Pre-Training at the LHC</span><span class="pub-right"><a href="https://arxiv.org/abs/2609.17738"><em>ML4PS 2026</em></a></span></div>
+      <div class="pub-row"><span class="pub-left">Similarity Pairing with Energy Mover's Distance for Self-Supervised Pre-Training at the LHC</span><span class="pub-right"><a href="https://ml4physicalsciences.github.io/2026/"><em>ML4PS 2026</em></a></span></div>
       <div class="pub-row"><span class="pub-left"><strong><u>Ho Fung Tsoi</u></strong><span class="grey">, Dylan Rankin</span></span><span class="pub-right"><a href="https://arxiv.org/abs/2609.17738">arXiv:2609.17738</a></span></div>
    </li>
 
    <li>
-      <div class="pub-row"><span class="pub-left">Self-Supervised Learning for Robust Resonance Mass Regression in Cascade Decays</span><span class="pub-right"><a href="https://arxiv.org/abs/2609.17726"><em>ML4PS 2026</em></a></span></div>
+      <div class="pub-row"><span class="pub-left">Self-Supervised Learning for Robust Resonance Mass Regression in Cascade Decays</span><span class="pub-right"><a href="https://ml4physicalsciences.github.io/2026/"><em>ML4PS 2026</em></a></span></div>
       <div class="pub-row"><span class="pub-left"><strong><u>Ho Fung Tsoi</u></strong><span class="grey">, Alex Yang, Luis Felipe Gutierrez Zagazeta, Shion Chen, Dylan Rankin</span></span><span class="pub-right"><a href="https://arxiv.org/abs/2609.17726">arXiv:2609.17726</a></span></div>
    </li>
 

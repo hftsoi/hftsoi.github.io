@@ -67,6 +67,25 @@ author_profile: false
   <li>
     <div class="talk-header">
       <span class="talk-left">
+        <strong>Machine Learning &amp; the Physical Sciences (ML4PS)</strong> — Georgia Tech, USA
+      </span>
+      <span class="talk-date">Dec 2026</span>
+    </div>
+    <div class="talk-title">
+      <a href="https://ml4physicalsciences.github.io/2026/">
+        Self-Supervised Learning for Robust Resonance Mass Regression in Cascade Decays
+      </a>
+    </div>
+    <div class="talk-title">
+      <a href="https://ml4physicalsciences.github.io/2026/">
+        Similarity Pairing with Energy Mover's Distance for Self-Supervised Pre-Training at the LHC
+      </a>
+    </div>
+  </li>
+  
+  <li>
+    <div class="talk-header">
+      <span class="talk-left">
         <strong>Fast Machine Learning for Science Conference (FastML)</strong> — UCSD, USA
       </span>
       <span class="talk-date">Sep 2026</span>
