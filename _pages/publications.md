@@ -61,7 +61,7 @@ author_profile: false
 .pub-row + .pub-row .pub-right a[href*="arxiv.org/abs/"]:hover { color: #8a0f08; }
 </style>
 
-Listed below are selected publications to which I was a primary author. I also co-authored papers by [CMS](https://cms.cern/collaboration) and [ATLAS](https://atlas.cern/) as a collaboration member. Complete list at [INSPIRE](https://inspirehep.net/authors/1791418). Preprints at [arXiv](https://arxiv.org/a/tsoi_h_1.html).
+Listed below are selected publications to which I made significant contributions. I also co-authored papers by [CMS](https://cms.cern/collaboration) and [ATLAS](https://atlas.cern/) as a collaboration member. Complete list at [INSPIRE](https://inspirehep.net/authors/1791418). Preprints at [arXiv](https://arxiv.org/a/tsoi_h_1.html).
 
 <!--
   Publications are grouped by year (newest first) with a single running number
@@ -72,7 +72,12 @@ Listed below are selected publications to which I was a primary author. I also c
 -->
 
 <div class="pub-year">2026</div>
-<ol class="rev-ol" reversed start="15" markdown="1">
+<ol class="rev-ol" reversed start="16" markdown="1">
+   <li>
+      <div class="pub-row"><span class="pub-left">Fast Machine Learning for Science: A Community Vision</span><span class="pub-right"><em>under review</em></span></div>
+      <div class="pub-row"><span class="pub-left"><span class="grey">Javier Duarte et al.</span></span><span class="pub-right"><a href="https://arxiv.org/abs/2612.37467">arXiv:2612.37467</a></span></div>
+   </li>
+   
    <li>
       <div class="pub-row"><span class="pub-left">SuperJEPA: Pretraining with a Supervision-Augmented Joint-Embedding Predictive Architecture for High Energy Physics</span><span class="pub-right"><em>under review</em></span></div>
       <div class="pub-row"><span class="pub-left"><span class="grey">Dylan Rankin,</span> <strong><u>Ho Fung Tsoi</u></strong></span><span class="pub-right"><a href="https://arxiv.org/abs/2610.36121">arXiv:2610.36121</a></span></div>
@@ -104,8 +109,8 @@ Listed below are selected publications to which I was a primary author. I also c
    </li>
 
    <li>
-      <div class="pub-row"><span class="pub-left">Anomaly Detection in the CMS Level-1 Trigger in Run 3</span><span class="pub-right"><em>manuscript in preparation</em></span></div>
-      <div class="pub-row"><span class="pub-left"><span class="grey">CMS Collaboration</span></span><span class="pub-right"><a href="https://cds.cern.ch/record/2967864?ln=en">CMS-PAS-MLG-25-001</a></span></div>
+      <div class="pub-row"><span class="pub-left">Nanosecond unsupervised anomaly detection for real-time data selection in the CMS experiment</span><span class="pub-right"><em>under review</em></span></div>
+      <div class="pub-row"><span class="pub-left"><span class="grey">CMS Collaboration</span></span><span class="pub-right"><a href="https://arxiv.org/abs/2612.22273">arXiv:2612.22273</a></span></div>
    </li>
 
    <li>
